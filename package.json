@@ -1,0 +1,17 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A Playwright Test repository automating the Sauce Demo checkout flow using the Page Object Model (POM) pattern.",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^25.6.1"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}
